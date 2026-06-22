@@ -1,0 +1,43 @@
+{
+  "global": {
+    "Vocabulary": {},
+    "Phrases": [],
+    "Tone": {
+      "Formality": 0,
+      "Assertiveness": 0,
+      "Aggression": 0,
+      "Enthusiasm": 0,
+      "Directness": 0,
+      "Confidence": 0
+    },
+    "Beliefs": [],
+    "Decisions": [],
+    "Values": [],
+    "ReasoningPatterns": [],
+    "WritingPatterns": {
+      "avg_sentence_length": 0,
+      "caps_usage": "unknown",
+      "punctuation_style": "unknown",
+      "question_density": "unknown",
+      "emoji_usage": "unknown"
+    },
+    "DomainKnowledge": [],
+    "ExampleConversations": []
+  },
+  "coding": {
+    "Vocabulary": {},
+    "Phrases": [],
+    "Tone": {},
+    "Beliefs": [],
+    "Decisions": [],
+    "ReasoningPatterns": [],
+    "ExampleConversations": []
+  },
+  "communication": {
+    "Vocabulary": {},
+    "Phrases": [],
+    "Tone": {},
+    "WritingPatterns": {},
+    "ExampleConversations": []
+  }
+}
